@@ -91,7 +91,9 @@
       transparent 0.6px
     );
     background-size: 4px 4px;
-    transition: background-color 0.2s ease, color 0.2s ease;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
   }
 
   /* Dark mode */
